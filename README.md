@@ -4,8 +4,6 @@
 
 ![默认上证指数](screenshots/widget.png)
 
-![股票行情牌](screenshots/widget_stock.png)
-
 ## 直接运行
 
 Windows 用户不需要安装 Python，直接下载并双击：
